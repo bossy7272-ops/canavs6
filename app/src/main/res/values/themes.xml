@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CanvasField" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#065F46</item>
+        <item name="colorPrimaryDark">#064E3B</item>
+        <item name="colorAccent">#10B981</item>
+        <item name="android:statusBarColor">#064E3B</item>
+        <item name="android:navigationBarColor">#0F172A</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
